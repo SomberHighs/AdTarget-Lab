@@ -1,0 +1,43 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Asset meta data should only be ignored when the project is not under version control
+!/[Aa]ssets/**/*.meta
+
+# Visual Studio and IDE files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity build files
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crash reports and logs
+sysinfo.txt
+crashlytics-build.properties
+
+# Local OS files
+.DS_Store
+Thumbs.db
