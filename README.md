@@ -23,7 +23,7 @@ npm test           # 32 engine and bridge tests (Vitest)
 npm run package:win # Windows x64 package (see below)
 ```
 
-The packaged Windows build is in `release/`:
+The repository does not include a prebuilt Windows app. To make one, run `npm run package:win`. The command creates these files in `release/` on your computer (the folder is not part of the repository):
 
 - `release/AdTarget-Lab-0.1.0-Windows-x64.zip` — copy this to a Windows PC, extract it, then run `AdTargetLab.exe`. The zip also contains the Unity test game in `AdTarget-Unity-Test-Game/`.
 - `release/AdTargetLab-win32-x64/` — the same app as an unpacked folder.
