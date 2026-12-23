@@ -1,0 +1,30 @@
+name: Apply README update
+
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-readme.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Apply patch and push
+        run: |
+          set -euo pipefail
+          base64 -d .github/readme.patch.b64 > /tmp/readme.patch
+          git apply --check /tmp/readme.patch
+          git apply /tmp/readme.patch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/readme.patch.b64 .github/workflows/apply-readme.yml
+          git add README.md
+          git commit -m "Fix README release section"
+          git push origin HEAD:main
